@@ -1,0 +1,418 @@
+<div class="admin-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">
+        <i class="bi bi-person-check-fill"></i>
+      </div>
+
+      <div>
+        <h5>TESDA Track</h5>
+        <small>Attendance System</small>
+      </div>
+    </div>
+
+    <div class="menu-title">MAIN MENU</div>
+
+    <nav class="sidebar-menu">
+
+      <a routerLink="/admin/dashboard" routerLinkActive="active">
+        <i class="bi bi-grid-1x2-fill"></i>
+        <span>Dashboard</span>
+      </a>
+
+      <a routerLink="/admin/scholars" routerLinkActive="active">
+        <i class="bi bi-people-fill"></i>
+        <span>Scholars</span>
+      </a>
+
+      <a routerLink="/admin/face-registration" routerLinkActive="active">
+        <i class="bi bi-camera-fill"></i>
+        <span>Face Registration</span>
+      </a>
+
+      <a routerLink="/admin/attendance" routerLinkActive="active">
+        <i class="bi bi-calendar-check-fill"></i>
+        <span>Attendance</span>
+      </a>
+
+      <a routerLink="/admin/programs" routerLinkActive="active">
+        <i class="bi bi-mortarboard-fill"></i>
+        <span>Programs</span>
+      </a>
+
+      <a routerLink="/admin/reports" routerLinkActive="active">
+        <i class="bi bi-bar-chart-fill"></i>
+        <span>Reports</span>
+      </a>
+
+      <div class="menu-title mt-4">SYSTEM</div>
+
+      <a routerLink="/admin/settings">
+        <i class="bi bi-gear-fill"></i>
+        <span>Settings</span>
+      </a>
+
+    </nav>
+
+    <div class="sidebar-bottom">
+
+      <div class="admin-profile">
+        <div class="profile-avatar">
+          A
+        </div>
+
+        <div class="profile-info">
+          <strong>Administrator</strong>
+          <small>System Admin</small>
+        </div>
+      </div>
+
+      <button class="logout-btn">
+        <i class="bi bi-box-arrow-right"></i>
+        Logout
+      </button>
+
+    </div>
+
+  </aside>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- TOP NAVBAR -->
+    <header class="topbar">
+
+      <div>
+        <button class="menu-btn">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div class="topbar-right">
+
+        <button class="notification-btn">
+          <i class="bi bi-bell"></i>
+          <span class="notification-dot"></span>
+        </button>
+
+        <div class="top-profile">
+          <div class="top-avatar">A</div>
+
+          <div class="d-none d-md-block">
+            <strong>Administrator</strong>
+            <small>Admin Account</small>
+          </div>
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- PAGE CONTENT -->
+    <div class="content">
+
+      <!-- WELCOME -->
+      <div class="welcome-section">
+
+        <div>
+          <span class="welcome-badge">
+            <i class="bi bi-circle-fill"></i>
+            System Online
+          </span>
+
+          <h1>Welcome back, Admin 👋</h1>
+
+          <p>
+            Here's what's happening with TESDA Track today.
+          </p>
+        </div>
+
+        <button class="btn btn-primary custom-btn">
+          <i class="bi bi-camera-fill"></i>
+          Open Attendance Scanner
+        </button>
+
+      </div>
+
+
+      <!-- STATISTICS -->
+      <div class="row g-4">
+
+        <div class="col-xl-3 col-md-6">
+
+          <div class="stat-card">
+
+            <div>
+              <p>Total Scholars</p>
+              <h2>250</h2>
+              <span class="increase">
+                <i class="bi bi-arrow-up"></i>
+                12% this month
+              </span>
+            </div>
+
+            <div class="stat-icon scholars">
+              <i class="bi bi-people-fill"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-xl-3 col-md-6">
+
+          <div class="stat-card">
+
+            <div>
+              <p>Present Today</p>
+              <h2>180</h2>
+              <span class="increase">
+                <i class="bi bi-arrow-up"></i>
+                8% today
+              </span>
+            </div>
+
+            <div class="stat-icon present">
+              <i class="bi bi-check-circle-fill"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-xl-3 col-md-6">
+
+          <div class="stat-card">
+
+            <div>
+              <p>Absent Today</p>
+              <h2>45</h2>
+              <span class="decrease">
+                <i class="bi bi-arrow-down"></i>
+                Needs attention
+              </span>
+            </div>
+
+            <div class="stat-icon absent">
+              <i class="bi bi-person-x-fill"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="col-xl-3 col-md-6">
+
+          <div class="stat-card">
+
+            <div>
+              <p>Late Today</p>
+              <h2>25</h2>
+              <span class="neutral">
+                Updated today
+              </span>
+            </div>
+
+            <div class="stat-icon late">
+              <i class="bi bi-clock-fill"></i>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- LOWER CONTENT -->
+      <div class="row g-4 mt-1">
+
+        <!-- RECENT ATTENDANCE -->
+        <div class="col-xl-8">
+
+          <div class="content-card">
+
+            <div class="card-header-custom">
+
+              <div>
+                <h4>Recent Attendance</h4>
+                <p>Latest scholar attendance activity</p>
+              </div>
+
+              <button class="btn btn-light">
+                View All
+                <i class="bi bi-arrow-right"></i>
+              </button>
+
+            </div>
+
+
+            <div class="table-responsive">
+
+              <table class="table align-middle attendance-table">
+
+                <thead>
+                  <tr>
+                    <th>Scholar</th>
+                    <th>Program</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+
+                  <tr>
+
+                    <td>
+                      <div class="student-info">
+                        <div class="student-avatar">J</div>
+
+                        <div>
+                          <strong>Juan Dela Cruz</strong>
+                          <small>TESDA-2026-001</small>
+                        </div>
+                      </div>
+                    </td>
+
+                    <td>Computer Systems Servicing</td>
+
+                    <td>08:01 AM</td>
+
+                    <td>
+                      <span class="status present-status">
+                        <i class="bi bi-check-circle-fill"></i>
+                        Present
+                      </span>
+                    </td>
+
+                  </tr>
+
+
+                  <tr>
+
+                    <td>
+                      <div class="student-info">
+
+                        <div class="student-avatar">M</div>
+
+                        <div>
+                          <strong>Maria Santos</strong>
+                          <small>TESDA-2026-002</small>
+                        </div>
+
+                      </div>
+                    </td>
+
+                    <td>Cookery NC II</td>
+
+                    <td>08:15 AM</td>
+
+                    <td>
+                      <span class="status late-status">
+                        <i class="bi bi-clock-fill"></i>
+                        Late
+                      </span>
+                    </td>
+
+                  </tr>
+
+
+                  <tr>
+
+                    <td>
+                      <div class="student-info">
+
+                        <div class="student-avatar">P</div>
+
+                        <div>
+                          <strong>Pedro Reyes</strong>
+                          <small>TESDA-2026-003</small>
+                        </div>
+
+                      </div>
+                    </td>
+
+                    <td>Housekeeping NC II</td>
+
+                    <td>08:20 AM</td>
+
+                    <td>
+                      <span class="status present-status">
+                        <i class="bi bi-check-circle-fill"></i>
+                        Present
+                      </span>
+                    </td>
+
+                  </tr>
+
+                </tbody>
+
+              </table>
+
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- FACE RECOGNITION CARD -->
+        <div class="col-xl-4">
+
+          <div class="scanner-card">
+
+            <div class="scanner-header">
+
+              <div>
+                <h4>Face Recognition</h4>
+                <p>Attendance Scanner</p>
+              </div>
+
+              <span class="live-badge">
+                <span></span>
+                LIVE
+              </span>
+
+            </div>
+
+
+            <div class="camera-preview">
+
+              <div class="camera-icon">
+                <i class="bi bi-camera-video-fill"></i>
+              </div>
+
+              <p>Camera is ready</p>
+
+              <small>
+                Open the scanner to start recognizing scholars
+              </small>
+
+            </div>
+
+
+            <button class="btn scanner-btn w-100">
+              <i class="bi bi-play-circle-fill"></i>
+              Start Scanner
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
